@@ -1,0 +1,133 @@
+{
+  "from": "v0.5.22 production state copy",
+  "known": {
+    "n": 479,
+    "pairs": 0,
+    "edgeHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "representativeHash": "bf6b018324bca229d0ddd99b8e06b4b62ccea16782743b47a4d804944ad0e0c3"
+  },
+  "tweets": [
+    {
+      "id": "2122799840057004296",
+      "url": "https://x.com/dlwh/status/2122799840057004296",
+      "text": "We’re releasing all 57 intermediate checkpoints from Marin “Mochi” 535B-A23B pretraining, including 10 from long-context extension. 18.2T tokens, about 61 TB of weights.\n\nhttps://huggingface.co/open-athena/Marin-Mochi-535B-A23B\n\nBlog: https://openathena.ai/blog/marin-mochi-pretraining-checkpoints/",
+      "author": {
+        "screen_name": "dlwh"
+      },
+      "created_at": "Tue Nov 17 21:11:36 +0000 2026",
+      "likes": 814,
+      "retweets": 92,
+      "replies": 27
+    },
+    {
+      "id": "2123433827234111659",
+      "url": "https://x.com/rasbt/status/2123433827234111659",
+      "text": "Whoa, great and even excessive Marin Mochi (535B-A23B) checkpoint drop (in a good way!)\n\nComes with great tech report btw with insights into why / how components were picked (for training stability and GPU throughput).\n\nShort fact sheet:\n\n1) Latent MoE with an extra RMSNorm on the latent that made latent MoE actually work (better)\n\n2) Classic 3:1 sliding-window/global gated GQA, partial RoPE (local) and NoPE (global)\n\n3) Adding short convolutions on keys, attention output, and MoE output\n\n4) Exclusive self-attention (XSA) -- I guess the end-of-the year architecture roundup this year won't be boring 😅",
+      "author": {
+        "screen_name": "rasbt"
+      },
+      "created_at": "Thu Nov 19 15:10:50 +0000 2026",
+      "likes": 150,
+      "retweets": 8,
+      "replies": 15,
+      "quote": {
+        "id": "2122799840057004296",
+        "url": "https://x.com/dlwh/status/2122799840057004296",
+        "text": "We’re releasing all 57 intermediate checkpoints from Marin “Mochi” 535B-A23B pretraining, including 10 from long-context extension. 18.2T tokens, about 61 TB of weights.\n\nhttps://huggingface.co/open-athena/Marin-Mochi-535B-A23B\n\nBlog: https://openathena.ai/blog/marin-mochi-pretraining-checkpoints/",
+        "author": {
+          "screen_name": "dlwh"
+        },
+        "created_at": "Tue Nov 17 21:11:36 +0000 2026",
+        "likes": 814,
+        "retweets": 92,
+        "replies": 27
+      }
+    },
+    {
+      "id": "2123467449257623770",
+      "url": "https://x.com/OfficialLoganK/status/2123467449257623770",
+      "text": "Introducing Genie 4 in the Gemini API + @GoogleAIStudio, our first world model for developers to build with and create new world model experiences 🔮\n\n Try it out: https://ai.studio/genie",
+      "author": {
+        "screen_name": "OfficialLoganK"
+      },
+      "created_at": "Thu Nov 19 17:24:26 +0000 2026",
+      "likes": 2715,
+      "retweets": 150,
+      "replies": 188,
+      "card": {
+        "url": "https://ai.studio/genie"
+      }
+    },
+    {
+      "id": "2123479057996116143",
+      "url": "https://x.com/GoogleAIStudio/status/2123479057996116143",
+      "text": "Genie 4 lets you step inside interactive environments and reshape them mid-session: shifting the weather, summoning characters, and generating adaptive native audio on the fly\n\ntry it today via the Gemini API and in AI Studio: https://ai.studio/genie",
+      "author": {
+        "screen_name": "GoogleAIStudio"
+      },
+      "created_at": "Thu Nov 19 18:10:34 +0000 2026",
+      "likes": 394,
+      "retweets": 37,
+      "replies": 28
+    }
+  ],
+  "openaiQuotes": [
+    {
+      "id": "2123212147207372857",
+      "url": "https://x.com/scaling01/status/2123212147207372857",
+      "text": "This is a good representation what OpenAI cares about:\nMathematics and AI research > Science, Professional work and Engineering >> everything else\n\nBut I'm very surprised that there are so few hard multimodal, game and cybersecurity benchmarks",
+      "created_at": "Thu Nov 19 00:29:57 +0000 2026",
+      "author": {
+        "screen_name": "scaling01"
+      },
+      "quote": {
+        "id": "2123208816129085479"
+      }
+    },
+    {
+      "id": "2123195701786202603",
+      "url": "https://x.com/kimmonismus/status/2123195701786202603",
+      "text": "This is a pretty good insight on how close we are to RSI, read these new numbers from OpenAI: \n\n- Agents now finish 46% of research tasks that take a human 2 to 4 hours, with zero human help. In March it was 23%. \n\n- The median OpenAI researcher uses $2,400 worth of agents per day (at API prices). \n\nThe top 10% are at $23,000. And for GPT-6.2 Astra, a pretraining researcher credits Codex with spotting core insights while they worked through an idea together.\n\npretty impressive",
+      "created_at": "Wed Nov 18 23:24:37 +0000 2026",
+      "author": {
+        "screen_name": "kimmonismus"
+      },
+      "quote": {
+        "id": "2123191365983248653"
+      }
+    },
+    {
+      "id": "2123208816129085479",
+      "url": "https://x.com/scaling01/status/2123208816129085479",
+      "text": "OpenAI data shows time horizons doubling every 3.8 months",
+      "created_at": "Thu Nov 19 00:16:43 +0000 2026",
+      "author": {
+        "screen_name": "scaling01"
+      },
+      "quote": {
+        "id": "2123191365983248653"
+      }
+    },
+    {
+      "id": "2123204842298785917",
+      "url": "https://x.com/AndrewCurran_/status/2123204842298785917",
+      "text": "The 90th percentile OpenAI researcher now uses around $23,000 worth of tokens per day, up 105% from September.",
+      "created_at": "Thu Nov 19 00:00:56 +0000 2026",
+      "author": {
+        "screen_name": "AndrewCurran_"
+      },
+      "quote": {
+        "id": "2123191365983248653"
+      }
+    },
+    {
+      "id": "2123191365983248653",
+      "url": "https://x.com/OpenAI/status/2123191365983248653",
+      "text": "We're sharing new data on how AI is changing research at OpenAI.\n\nWe find researchers' AI use continues to rise exponentially, and agents are completing longer tasks, but human involvement remains central in research. Researchers are also spending more time on safety and alignment, with human effort in these areas growing faster than in any other individual research area.\n\nThis report aims to increase transparency around research acceleration and inform the governance of increasingly capable AI. We believe that AI labs should be required to track and publicly report indicators of recursive self-improvement (RSI): the process by which AI accelerates the development of future AI systems. \n\nOur hope is that this expanded report will help sustain and advance shared measurement norms across the industry.\n\nhttps://openai.com/index/research-acceleration-jagged-frontier/",
+      "created_at": "Wed Nov 18 23:07:23 +0000 2026",
+      "author": {
+        "screen_name": "OpenAI"
+      }
+    }
+  ]
+}

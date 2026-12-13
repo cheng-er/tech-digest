@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xml:lang="en-us" xmlns="http://www.w3.org/2005/Atom"><title>Simon Willison's Weblog</title><link href="http://simonwillison.net/" rel="alternate"/><link href="http://simonwillison.net/atom/everything/" rel="self"/><id>http://simonwillison.net/</id><updated>2026-11-19T20:43:57+00:00</updated><author><name>Simon Willison</name></author><entry><title>External sandboxes for coding agents</title><link href="https://simonwillison.net/2026/Nov/17/external-sandboxes-for-coding-agents/" rel="alternate"/><published>2026-11-17T22:52:29+00:00</published><updated>2026-11-17T22:52:29+00:00</updated><id>https://simonwillison.net/2026/Nov/17/external-sandboxes-for-coding-agents/</id><summary type="html">
+    
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://blog.primeradiant.com/external-sandboxes-for-coding-agents/"&gt;External sandboxes for coding agents&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt;
+I've been exploring new ways to sandbox code that is executed by agents, with a focus on making it safer to try out local models without worrying that a mistake or prompt injection attack might cause them to take damaging actions on a machine.&lt;/p&gt;
+&lt;p&gt;I worked on this project with &lt;a href="https://primeradiant.com"&gt;Prime Radiant&lt;/a&gt;, the AI research lab behind Superpowers and &lt;a href="https://github.com/orgs/prime-radiant-inc/repositories"&gt;other projects&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://blog.primeradiant.com/external-sandboxes-for-coding-agents/"&gt;My post&lt;/a&gt; on the Prime Radiant blog introduces the &lt;strong&gt;external sandbox&lt;/strong&gt; pattern, where code executed by the agent runs inside a dedicated sandbox while the agent itself lives outside of that sandbox.&lt;/p&gt;
+&lt;p&gt;To demonstrate this pattern we've released three sandbox server implementations:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://github.com/prime-radiant-inc/external-sandbox-v86"&gt;external-sandbox-v86&lt;/a&gt; runs a Node.js server which then uses &lt;a href="https://github.com/copy/v86"&gt;v86&lt;/a&gt; to run Alpine Linux inside WebAssembly.&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://github.com/prime-radiant-inc/external-sandbox-container"&gt;external-sandbox-container&lt;/a&gt; is a Python web server which runs the sandbox in Alpine Linux inside an Apple Containers instance.&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://github.com/prime-radiant-inc/external-sandbox-quicksand"&gt;external-sandbox-quicksand&lt;/a&gt; is another Python web server, this time using Microsoft's &lt;a href="https://github.com/microsoft/quicksand"&gt;Quicksand&lt;/a&gt; sandboxing library, which bundles QEMU &lt;em&gt;and&lt;/em&gt; Alpine Linux in a Python package!&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Each of these implementations offers the same localhost API. You can then configure Pi, Claude Code, or Codex to send API calls to that sandbox any time they want to execute code.&lt;/p&gt;
+&lt;p&gt;The sandboxes also include an optional HTTP/HTTPS allow-list proxy, so you can control exactly which hosts your agent's code is allowed to communicate with - plus a credential replacement mechanism to make authenticated API calls without sharing a secret with the agent. Here's the UI you can use to reconfigure that proxy while the sandbox is still running:&lt;/p&gt;
+&lt;p&gt;&lt;img alt="The network policy page with allowed destinations, the policy JSON editor and recent proxy activity" src="https://static.simonwillison.net/static/2026/sandbox-proxy.png" /&gt;&lt;/p&gt;
+&lt;p&gt;I continue to be fascinated by the challenge of safely running untrusted code. This external sandbox pattern provides a neat way to experiment with different approaches.
+
+
+    &lt;p&gt;Tags: &lt;a href="https://simonwillison.net/tags/sandboxing"&gt;sandboxing&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/security"&gt;security&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/ai"&gt;ai&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/webassembly"&gt;webassembly&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/generative-ai"&gt;generative-ai&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/llms"&gt;llms&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/coding-agents"&gt;coding-agents&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/claude-code"&gt;claude-code&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/codex"&gt;codex&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/pi"&gt;pi&lt;/a&gt;&lt;/p&gt;
+
+
+
+</summary><category term="sandboxing"/><category term="security"/><category term="ai"/><category term="webassembly"/><category term="generative-ai"/><category term="llms"/><category term="coding-agents"/><category term="claude-code"/><category term="codex"/><category term="pi"/></entry><entry><title>Quoting Go Proverbs</title><link href="https://simonwillison.net/2026/Nov/17/go-proverbs/" rel="alternate"/><published>2026-11-17T06:16:26+00:00</published><updated>2026-11-17T06:16:26+00:00</updated><id>https://simonwillison.net/2026/Nov/17/go-proverbs/</id><summary type="html">
+    &lt;blockquote cite="https://go-proverbs.github.io"&gt;&lt;p&gt;A little copying is better than a little dependency.&lt;/p&gt;&lt;/blockquote&gt;
+&lt;p class="cite"&gt;&amp;mdash; &lt;a href="https://go-proverbs.github.io"&gt;Go Proverbs&lt;/a&gt;, &lt;a href="https://news.ycombinator.com/item?id=50516689#50526408"&gt;via&lt;/a&gt;&lt;/p&gt;
+
+    &lt;p&gt;Tags: &lt;a href="https://simonwillison.net/tags/go"&gt;go&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/programming"&gt;programming&lt;/a&gt;&lt;/p&gt;
+
+
+
+</summary><category term="go"/><category term="programming"/></entry></feed>

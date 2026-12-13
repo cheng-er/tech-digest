@@ -1,0 +1,21 @@
+{
+  "name": "tech-digest",
+  "version": "0.1.0",
+  "type": "module",
+  "private": true,
+  "bin": {
+    "tech-digest": "bin/tech-digest.mjs"
+  },
+  "engines": {
+    "node": ">=24 <25"
+  },
+  "scripts": {
+    "check": "node --test test/*.test.mjs",
+    "collect": "node bin/tech-digest.mjs collect"
+  },
+  "dependencies": {
+    "@larksuiteoapi/node-sdk": "1.76.0",
+    "cheerio": "1.1.2",
+    "fast-xml-parser": "5.3.6"
+  }
+}

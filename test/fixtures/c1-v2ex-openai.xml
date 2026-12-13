@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+<title>OpenAI</title>
+<subtitle>way to explore</subtitle>
+
+<icon>https://cdn.v2ex.com/navatar/fd2c/5e46/1135_normal.png?m=1751736785</icon>
+
+
+<logo>https://cdn.v2ex.com/navatar/fd2c/5e46/1135_large.png?m=1751736785</logo>
+
+<link rel="alternate" type="text/html" href="https://www.v2ex.com/" />
+<link rel="self" type="application/atom+xml" href="https://www.v2ex.com/feed/openai.xml" />
+<id>https://www.v2ex.com/</id>
+
+<updated>2026-12-05T05:49:43Z</updated>
+
+<rights>Copyright © 2010-2018, V2EX</rights>
+<entry>
+	<title>现在的重置不与自然重置冲突了吗？ 我刚刚好像又重置了</title>
+	<link rel="alternate" type="text/html" href="https://www.v2ex.com/t/1262356#reply10" />
+	<id>tag:www.v2ex.com,2026-12-05:/t/1262356</id>
+	<published>2026-12-05T03:31:29Z</published>
+	<updated>2026-12-05T05:49:43Z</updated>
+	<author>
+		<name>Yum097</name>
+		<uri>https://www.v2ex.com/member/Yum097</uri>
+	</author>
+	<content type="html" xml:base="https://www.v2ex.com/" xml:lang="en"><![CDATA[
+
+	]]></content>
+</entry><entry>
+	<title>Codex 的回复看得心累，像做了一层转码压缩，如何才能让 Codex 说人话？</title>
+	<link rel="alternate" type="text/html" href="https://www.v2ex.com/t/1262194#reply2" />
+	<id>tag:www.v2ex.com,2026-12-04:/t/1262194</id>
+	<published>2026-12-04T07:32:50Z</published>
+	<updated>2026-12-04T07:36:38Z</updated>
+	<author>
+		<name>fkdtz</name>
+		<uri>https://www.v2ex.com/member/fkdtz</uri>
+	</author>
+	<content type="html" xml:base="https://www.v2ex.com/" xml:lang="en"><![CDATA[
+	<p>ChatGPT 聊天挺好的，可在 Codex 里就经常变成下面这样</p>
+<table>
+<thead>
+<tr>
+<th>Codex 回复</th>
+<th>人话</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>终态期间的重复回调会被幂等忽略</td>
+<td>任务已经完成、失败或超时之后，同样的回调直接丢掉</td>
+</tr>
+<tr>
+<td>接口响应叫「回报」，创建任务叫「建档」</td>
+<td>接口返回，创建任务</td>
+</tr>
+<tr>
+<td>60 秒和 600 秒，均含上限</td>
+<td>60 秒和 600 秒都可以，超过才拦住</td>
+</tr>
+<tr>
+<td>时长应上报，随后回退到草稿时长</td>
+<td>先用这次传入的时长，没有再用草稿里的</td>
+</tr>
+<tr>
+<td>信息不足时给出保守配置</td>
+<td>直接写明缺了哪项、用的是哪个尺寸</td>
+</tr>
+</tbody></table><p><code><a href="http://AGENTS.md" rel="nofollow">AGENTS.md</a></code> 写过要求，有点效果但不多，问题是不治本，有没有人能让 Codex 说人话呀</p>
+
+	]]></content>
+</entry><entry>
+	<title>下个月不会续订 Codex 了</title>
+	<link rel="alternate" type="text/html" href="https://www.v2ex.com/t/1262003#reply56" />
+	<id>tag:www.v2ex.com,2026-12-03:/t/1262003</id>
+	<published>2026-12-03T13:41:02Z</published>
+	<updated>2026-12-04T17:22:52Z</updated>
+	<author>
+		<name>siyemao</name>
+		<uri>https://www.v2ex.com/member/siyemao</uri>
+	</author>
+	<content type="html" xml:base="https://www.v2ex.com/" xml:lang="en"><![CDATA[
+	<p>我感觉现在的 Gpt 简直是人工智障，在我的所有任务上，我是说所有任务，sol6.2 都远远不如 ds4.1flash，比如让他解决一个 bug，sol6.2 回复得很快，但是会给一些假大空的泛泛之谈，不像是 agent 反倒是 chatbot，反观 ds，能够不断思考、执行，很久之后会给我找到 bug 的解决办法。可能给 sol 更全的提示词也能做到，但是 ds 更简单的提示词就能完成啊（缺点就是真的很慢），更别提 opus5.5 了，我简直不敢相信在评分上，sol6.2 竟然跟 opus5.5 是同一等级的模型，在我的体验上完全是天壤之别啊！</p>
+<p>而在 chat 上，额度跟 agent 合并了不说，速度是真的很慢啊，回答一个问题，gemini 早就好了 gpt 还在那思考，经过我对比，给出的回答不比 neon 好多少，两者完全伯仲之间，但是 neon 速度快多了好吧。</p>
+<p>在 harness 上，codex 也没有之前好用了，你敢信我在电脑上开了一个对话，手机上居然怎么找也找不到，简直无语，而且手机端每次都要等半天连接，opencode 体验下来好用多了，我现在几乎都在使用 opencode。</p>
+<p>在自动化上，codex 连一个打卡任务都完不成，每次都因为一些鸡毛蒜皮的小事停下来让我确认，我真的一整个大无语！</p>
+<p>反正可能我的任务都没那么难吧，根据我的体验，opencodego10 美金的套餐，远远比 plus20 美金更好用、更耐用。如果需要更高端的模型，我已经年付订阅了 google pro，别说 neon，hydrogen 都比 gpt 好用多了！</p>
+<p>已严肃取消 plus 订阅！！！</p>
+
+	]]></content>
+</entry><entry>
+	<title>GPT-6-Luna 还有用处吗？手上还有好几个 free 号</title>
+	<link rel="alternate" type="text/html" href="https://www.v2ex.com/t/1261991#reply3" />
+	<id>tag:www.v2ex.com,2026-12-03:/t/1261991</id>
+	<published>2026-12-03T12:31:41Z</published>
+	<updated>2026-12-03T13:39:27Z</updated>
+	<author>
+		<name>FakerLeung</name>
+		<uri>https://www.v2ex.com/member/FakerLeung</uri>
+	</author>
+	<content type="html" xml:base="https://www.v2ex.com/" xml:lang="en"><![CDATA[
+	<p>不知道能用来干嘛，6-luna 和 5.6-luna 和 dsv4.1f，日常可以怎么分配任务？</p>
+
+	]]></content>
+</entry>
+</feed>

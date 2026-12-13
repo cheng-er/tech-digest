@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Lobsters: ai - Developing artificial intelligence, machine learning, LLMs.</title>
+    <link>https://lobste.rs/</link>
+    <atom:link href="https://lobste.rs/t/ai.rss" rel="self"/>
+    <description>ai - Developing artificial intelligence, machine learning, LLMs.</description>
+    <pubDate>Thu, 03 Dec 2026 13:45:25 -0600</pubDate>
+    <ttl>120</ttl>
+    <item>
+      <title>The Riemann Hypothesis for humans</title>
+      <link>https://arxiv.org/html/2612.03144v1</link>
+      <guid>https://lobste.rs/s/yeiued</guid>
+      <author>arxiv.org via bitshift</author>
+      <pubDate>Thu, 03 Dec 2026 13:45:25 -0600</pubDate>
+      <comments>https://lobste.rs/s/yeiued/riemann_hypothesis_for_humans</comments>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/yeiued/riemann_hypothesis_for_humans"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <category>math</category>
+      <category>ai</category>
+    </item>
+    <item>
+      <title>Ephyra: A new agentic property-based testing library to find the bugs you missed</title>
+      <link>https://www.datadoghq.com/blog/ai/agentic-property-based-testing-with-ephyra/</link>
+      <guid>https://lobste.rs/s/qinm2c</guid>
+      <author>datadoghq.com via joomy</author>
+      <pubDate>Thu, 03 Dec 2026 13:21:28 -0600</pubDate>
+      <comments>https://lobste.rs/s/qinm2c/ephyra_new_agentic_property_based</comments>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/qinm2c/ephyra_new_agentic_property_based"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <category>testing</category>
+      <category>ai</category>
+    </item>
+    <item>
+      <title>Amber Eye: a Slay the Spire engine approaching top-level play</title>
+      <link>https://8e9f.github.io/amber_eye/</link>
+      <guid>https://lobste.rs/s/bi3qf0</guid>
+      <author>8e9f.github.io via aw1621107</author>
+      <pubDate>Wed, 02 Dec 2026 12:31:50 -0600</pubDate>
+      <comments>https://lobste.rs/s/bi3qf0/amber_eye_slay_spire_engine_approaching</comments>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/bi3qf0/amber_eye_slay_spire_engine_approaching"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <category>games</category>
+      <category>ai</category>
+    </item>
+    <item>
+      <title>An Introduction to Probabilistic Programming (2021)</title>
+      <link>https://arxiv.org/abs/1809.10756</link>
+      <guid>https://lobste.rs/s/qtjgym</guid>
+      <author>arxiv.org via priime</author>
+      <pubDate>Mon, 30 Nov 2026 12:47:51 -0600</pubDate>
+      <comments>https://lobste.rs/s/qtjgym/introduction_probabilistic</comments>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/qtjgym/introduction_probabilistic"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <category>ai</category>
+      <category>plt</category>
+    </item>
+    <item>
+      <title>The Agent Use of Agent Beings: Agent Cybernetics Is the Missing Science of Foundation Agents</title>
+      <link>https://arxiv.org/html/2605.10754</link>
+      <guid>https://lobste.rs/s/4mt9fz</guid>
+      <author>arxiv.org via saulshanabrook</author>
+      <pubDate>Sun, 29 Nov 2026 12:42:55 -0600</pubDate>
+      <comments>https://lobste.rs/s/4mt9fz/agent_use_agent_beings_agent_cybernetics</comments>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/4mt9fz/agent_use_agent_beings_agent_cybernetics"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <category>ai</category>
+    </item>
+</channel>
+</rss>

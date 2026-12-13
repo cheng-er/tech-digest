@@ -1,0 +1,10 @@
+Use only your X search tools to discover real posts. Execute exactly the fixed x_keyword_search queries below, each with limit 10 and mode Top. If necessary, use search_tool and use_tool only to locate and invoke x_keyword_search. Do not modify the queries, run other searches, or fetch threads. Do not use the shell, filesystem, credentials, general web search, or subagents. If the tool is unavailable, return [].
+
+FIXED X KEYWORD QUERIES
+{{queries}}
+
+Keep up to {{maxPosts}} real, relevant posts by the named builders. Prefer AI agent architecture, engineering, workflows, model evaluations and comparisons with evidence, and substantive technical writing or learning resources. Exclude hype, promotional templates, giveaways, reposts, and filler. Omit weak results even when space remains.
+
+Return ONLY a JSON array. Each element must have:
+{"url":"https://x.com/<handle>/status/<digits>","author":"@handle","posted_at":"ISO time","likes":number or null,"reposts":number or null,"replies":number or null,"views":number or null}
+Copy exact post URLs returned by search. Use null for unavailable counts. Do not invent results or add summaries.

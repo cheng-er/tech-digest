@@ -1,0 +1,26 @@
+{
+  "rss": "<rss><channel><item><title>AI model release</title><link>https://example.org/news/model</link><description>Evidence</description><pubDate>Mon, 16 Nov 2026 00:00:00 GMT</pubDate></item></channel></rss>",
+  "hn": {
+    "hits": [
+      {
+        "objectID": "42",
+        "title": "AI model release",
+        "url": "https://example.org/model",
+        "points": 200,
+        "created_at": "2026-11-16"
+      }
+    ]
+  },
+  "trending": "<article class=\"Box-row\"><h2><a href=\"/team/ai-tool\">team / ai-tool</a></h2><p>AI model inference</p><a href=\"/team/ai-tool/stargazers\">1,200</a><span class=\"float-sm-right\">200 stars today</span></article>",
+  "github": {
+    "items": [
+      {
+        "full_name": "team/ai-tool",
+        "html_url": "https://github.com/team/ai-tool",
+        "description": "AI tool",
+        "stargazers_count": 1200,
+        "created_at": "2026-11-16"
+      }
+    ]
+  }
+}

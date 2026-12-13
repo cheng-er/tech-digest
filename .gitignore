@@ -1,0 +1,13 @@
+node_modules/
+state/
+*.db
+*.db-*
+config/local.json
+*.sqlite
+*.sqlite-*
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.log

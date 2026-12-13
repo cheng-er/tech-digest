@@ -1,0 +1,9 @@
+Use only your X search tools to discover real posts. Use native x_keyword_search or x_semantic_search, or use search_tool and use_tool only to locate and invoke those X tools. Do not use the shell, filesystem, credentials, general web search, or subagents. If X search is unavailable, return [].
+
+Every x_keyword_search call must include since:{{sinceDate}}, min_faves:{{minFaves}}, and -filter:replies, with limit=10. A higher min_faves value is allowed. Never lower it or omit any required operator. Use x_semantic_search only to identify search angles. Any post surfaced through semantic search must have at least {{minFaves}} observed likes to be returned.
+
+Return up to {{maxPosts}} substantive technical posts. Include AI agent architecture, orchestration, engineering practices, workflows, and evaluations. Include model evaluations, hands-on comparisons, and leaderboard interpretations that explain the tasks, data, costs, or comparison process. Include high-quality technical long reads, tutorials, and courses that explain mechanisms or tradeoffs. Relevant research and translations can qualify. Exclude pure slogans, promotional templates, giveaways, engagement bait, and shallow posts that report rankings or claims without evidence. Omit weak results even when space remains.
+
+Return ONLY a JSON array. Each element must have:
+{"url":"https://x.com/<handle>/status/<digits>","author":"@handle","posted_at":"ISO time","likes":number or null,"reposts":number or null,"replies":number or null,"views":number or null}
+Copy exact post URLs returned by search. Use null for unavailable counts. Do not invent results or add summaries.

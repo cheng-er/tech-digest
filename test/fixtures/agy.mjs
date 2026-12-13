@@ -1,0 +1,21 @@
+import fs from 'node:fs';
+const mode=process.argv[2], args=process.argv.slice(3);
+if (!args.includes('--sandbox') || !args.includes('--disable-slash-commands') || args.includes('--dangerously-skip-permissions')) process.exit(7);
+if (process.env.NODE_OPTIONS || process.env.NEWS_FAKE_SECRET) process.exit(8);
+if (fs.readdirSync(process.cwd()).length && !fs.readdirSync(process.cwd()).every(n=>n.startsWith('attempt-'))) process.exit(9);
+process.stdin.setEncoding('utf8');
+let input='';for await (const chunk of process.stdin) input+=chunk;
+const envelope=JSON.parse(input); if(envelope.event!=='user') process.exit(10);
+const prompt=envelope.message.content;
+const items=JSON.parse(prompt.split('\n条目：')[1]);
+if (mode === 'capture') console.log(JSON.stringify({ event: 'prompt', items }));
+const model=args[args.indexOf('--model')+1];
+if(mode==='timeout') await new Promise(r=>setTimeout(r,60000));
+if(mode==='exit') process.exit(3);
+if(mode==='bad-outer') {console.log('{');process.exit();}
+const summary=prompt.includes('已入选条目');
+let rows=items.map(i=>({id:i.id,score:8,reason:'公开证据充分',summary:'公开发布了新的技术实现。'}));
+if(mode==='partial') rows=[rows[1],{...rows[0],id:'wrong-id'}, {...rows[2],score:11}, {...rows[3],reason:'english'}, rows[4]].filter(Boolean);
+if(mode==='bad-inner') rows='broken';
+const failed=mode==='status' || mode==='fallback' && model.startsWith('gemini');
+console.log(JSON.stringify({event:'result',result:{status:failed?'ERROR':'SUCCESS',response:typeof rows==='string'?rows:JSON.stringify(rows),usage:{input_tokens:20,output_tokens:10,total_tokens:30}}}));

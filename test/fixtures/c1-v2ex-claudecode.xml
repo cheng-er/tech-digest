@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+<title>Claude Code</title>
+<subtitle>way to explore</subtitle>
+
+<icon>https://cdn.v2ex.com/navatar/1477/02db/1202_normal.png?m=1775237570</icon>
+
+
+<logo>https://cdn.v2ex.com/navatar/1477/02db/1202_large.png?m=1775237570</logo>
+
+<link rel="alternate" type="text/html" href="https://www.v2ex.com/" />
+<link rel="self" type="application/atom+xml" href="https://www.v2ex.com/feed/claudecode.xml" />
+<id>https://www.v2ex.com/</id>
+
+<updated>2026-12-04T08:37:52Z</updated>
+
+<rights>Copyright © 2010-2018, V2EX</rights>
+<entry>
+	<title>求购 0 注入的 ccmax 渠道，综合分数能到 90 分的渠道</title>
+	<link rel="alternate" type="text/html" href="https://www.v2ex.com/t/1262214#reply2" />
+	<id>tag:www.v2ex.com,2026-12-04:/t/1262214</id>
+	<published>2026-12-04T08:04:24Z</published>
+	<updated>2026-12-04T08:37:52Z</updated>
+	<author>
+		<name>AIwts</name>
+		<uri>https://www.v2ex.com/member/AIwts</uri>
+	</author>
+	<content type="html" xml:base="https://www.v2ex.com/" xml:lang="en"><![CDATA[
+	<p>大量求购</p>
+
+	]]></content>
+</entry><entry>
+	<title>现在如何继续订阅 claude? 成本太大了。</title>
+	<link rel="alternate" type="text/html" href="https://www.v2ex.com/t/1259123#reply22" />
+	<id>tag:www.v2ex.com,2026-11-23:/t/1259123</id>
+	<published>2026-11-23T06:20:41Z</published>
+	<updated>2026-11-26T10:29:33Z</updated>
+	<author>
+		<name>lyxxxh2</name>
+		<uri>https://www.v2ex.com/member/lyxxxh2</uri>
+	</author>
+	<content type="html" xml:base="https://www.v2ex.com/" xml:lang="en"><![CDATA[
+	<p>之前一直用 5 个 claude pro。(不敢开 max,怕封)。</p>
+<p>现在用了<code>gpt 5x</code> ,总用的不舒服。</p>
+<ol>
+<li>没有 opus 那种中间挡位,平时修 bug 和写 spec 都喜欢用他。</li>
+<li>
+sol 不会主动推动进入。  <ul>
+<li>比如我说问题是 xx, sol:是的,问题是 xx。  (我让你修复啊,赞同我干啥!)</li>
+</ul>
+</li>
+<li>额度不够用,听说 claude pro 相当于 1.8x 的 chatgpt plus。 </li>
+</ol>
+<hr/>
+<p>我目前想的方案:
+方案 1:</p>
+<p>5 个 claude pro + 5 个 kyc:</p>
+<p>5 个 claude pro 就是 388 * 5 = ￥1940。</p>
+<p>成本有点大</p>
+<p>方案 2:</p>
+<p>1 个 claude max + kyc:
+我能稳用 pro,但是没用过 max,试错成本有点大。</p>
+<p>899 + 388 = ￥1287</p>
+<p>kyc 出了之后,请问你们是如何继续用 claude 的?</p>
+<p>有推荐的 kyc 认证购买渠道吗?（不想去踩坑）</p>
+
+	]]></content>
+</entry><entry>
+	<title>Claude Code 的登陆信息显示为 Unknown</title>
+	<link rel="alternate" type="text/html" href="https://www.v2ex.com/t/1257992#reply0" />
+	<id>tag:www.v2ex.com,2026-11-18:/t/1257992</id>
+	<published>2026-11-18T06:40:13Z</published>
+	<updated>2026-10-29T06:39:13Z</updated>
+	<author>
+		<name>henryforward</name>
+		<uri>https://www.v2ex.com/member/henryforward</uri>
+	</author>
+	<content type="html" xml:base="https://www.v2ex.com/" xml:lang="en"><![CDATA[
+	<p>当我使用网页端访问 Claude 登陆的时候，点击 Account 之后，发现 Where you’re logged in 里面的 Device 和 Location 都能正常显示 VPN 对应的信息，且目前 Claude 网页端可以正常使用 Pro 的所有功能。</p>
+<p>但是，如果 Claude Code 登陆并 Authorize 的时候，Location 就会显示为 Unknown，感觉这是个潜在的风险，不敢继续使用害怕被封。请问大家使用的时候遇到过这种情况吗？</p>
+
+	]]></content>
+</entry><entry>
+	<title>Pro 订阅账户又出现验证门户</title>
+	<link rel="alternate" type="text/html" href="https://www.v2ex.com/t/1257884#reply7" />
+	<id>tag:www.v2ex.com,2026-11-18:/t/1257884</id>
+	<published>2026-11-18T01:14:35Z</published>
+	<updated>2026-11-18T06:43:29Z</updated>
+	<author>
+		<name>BeijingBaby</name>
+		<uri>https://www.v2ex.com/member/BeijingBaby</uri>
+	</author>
+	<content type="html" xml:base="https://www.v2ex.com/" xml:lang="en"><![CDATA[
+	<p>API Error: Your account can't receive replies from Claude right now. You can find the next step in the Anthropic Verification Portal: <a href="http://portal.anthropic.com/verify?org=x" rel="nofollow">portal.anthropic.com/verify?org=x</a> …，又废掉一个号。</p>
+
+	]]></content>
+</entry>
+</feed>

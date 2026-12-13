@@ -1,0 +1,31 @@
+[
+  { "handle": "bcherny" },
+  { "handle": "_catwu", "affiliation": "OpenAI" },
+  { "handle": "alexalbert__" },
+  { "handle": "addyosmani" },
+  { "handle": "jarredsumner" },
+  { "handle": "embirico" },
+  { "handle": "OfficialLoganK" },
+  { "handle": "_mohansolo" },
+  { "handle": "karpathy" },
+  { "handle": "mitchellh" },
+  { "handle": "mitsuhiko" },
+  {
+    "handle": "GeoffreyHuntley",
+    "excludePatterns": ["\\bbags\\.fm\\b", "\\bcreator\\s+coin\\b", "\\b(?:memecoin|airdrop|token\\s+launch)\\b", "\\$[A-Z]{2,8}\\b"]
+  },
+  { "handle": "thorstenball" },
+  { "handle": "dexhorthy" },
+  { "handle": "zeeg" },
+  { "handle": "HamelHusain" },
+  { "handle": "poteto" },
+  { "handle": "mattpocockuk", "enabled": false, "note": "paused X until 2027-01-01" },
+  { "handle": "ggerganov" },
+  { "handle": "awnihannun" },
+  { "handle": "mvanhorn" },
+  { "handle": "PawelHuryn" },
+  { "handle": "akshay_pachaar" },
+  { "handle": "9hills", "lang": "zh" },
+  { "handle": "KobinFlow", "lang": "zh" },
+  { "handle": "chasen_liao", "lang": "zh" }
+]

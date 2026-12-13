@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/" xml:lang="en-US">
+  <id>tag:github.com,2008:https://github.com/google-gemini/gemini-cli/releases</id>
+  <link type="text/html" rel="alternate" href="https://github.com/google-gemini/gemini-cli/releases"/>
+  <link type="application/atom+xml" rel="self" href="https://github.com/google-gemini/gemini-cli/releases.atom"/>
+  <title>Release notes from gemini-cli</title>
+  <updated>2026-12-05T01:11:31Z</updated>
+  <entry>
+    <id>tag:github.com,2008:Repository/968197216/v0.73.0-nightly.20261205.g8ba1fdb29</id>
+    <updated>2026-12-05T01:19:21Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261205.g8ba1fdb29"/>
+    <title>Release v0.73.0-nightly.20261205.g8ba1fdb29</title>
+    <content type="html">&lt;h2&gt;What&#39;s Changed&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;refactor(docker): ship bundled CLI on clean multi-stage Node 22 runtime by &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/DavidAPierce/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/DavidAPierce&quot;&gt;@DavidAPierce&lt;/a&gt; in &lt;a class=&quot;issue-link js-issue-link&quot; data-error-text=&quot;Failed to load title&quot; data-id=&quot;6775672658&quot; data-permission-text=&quot;Title is private&quot; data-url=&quot;https://github.com/google-gemini/gemini-cli/issues/30601&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/google-gemini/gemini-cli/pull/30601/hovercard&quot; href=&quot;https://github.com/google-gemini/gemini-cli/pull/30601&quot;&gt;#30601&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;chore(deps): update workspace dependencies and sandbox runtime pins by &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/DavidAPierce/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/DavidAPierce&quot;&gt;@DavidAPierce&lt;/a&gt; in &lt;a class=&quot;issue-link js-issue-link&quot; data-error-text=&quot;Failed to load title&quot; data-id=&quot;6757969838&quot; data-permission-text=&quot;Title is private&quot; data-url=&quot;https://github.com/google-gemini/gemini-cli/issues/30594&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/google-gemini/gemini-cli/pull/30594/hovercard&quot; href=&quot;https://github.com/google-gemini/gemini-cli/pull/30594&quot;&gt;#30594&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;Full Changelog&lt;/strong&gt;: &lt;a class=&quot;commit-link&quot; href=&quot;https://github.com/google-gemini/gemini-cli/compare/v0.73.0-nightly.20261204.gd2d10b90a...v0.73.0-nightly.20261205.g8ba1fdb29&quot;&gt;&lt;tt&gt;v0.73.0-nightly.20261204.gd2d10b90a...v0.73.0-nightly.20261205.g8ba1fdb29&lt;/tt&gt;&lt;/a&gt;&lt;/p&gt;</content>
+    <author>
+      <name>gemini-cli-robot</name>
+    </author>
+    <media:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/224641728?s=60&amp;v=4"/>
+  </entry>
+  <entry>
+    <id>tag:github.com,2008:Repository/968197216/v0.73.0-nightly.20261204.gd2d10b90a</id>
+    <updated>2026-12-04T01:22:17Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261204.gd2d10b90a"/>
+    <title>Release v0.73.0-nightly.20261204.gd2d10b90a</title>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Full Changelog&lt;/strong&gt;: &lt;a class=&quot;commit-link&quot; href=&quot;https://github.com/google-gemini/gemini-cli/compare/v0.73.0-nightly.20261203.gd2d10b90a...v0.73.0-nightly.20261204.gd2d10b90a&quot;&gt;&lt;tt&gt;v0.73.0-nightly.20261203.gd2d10b90a...v0.73.0-nightly.20261204.gd2d10b90a&lt;/tt&gt;&lt;/a&gt;&lt;/p&gt;</content>
+    <author>
+      <name>gemini-cli-robot</name>
+    </author>
+    <media:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/224641728?s=60&amp;v=4"/>
+  </entry>
+  <entry>
+    <id>tag:github.com,2008:Repository/968197216/v0.73.0-nightly.20261203.gd2d10b90a</id>
+    <updated>2026-12-03T01:23:03Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261203.gd2d10b90a"/>
+    <title>Release v0.73.0-nightly.20261203.gd2d10b90a</title>
+    <content type="html">&lt;h2&gt;What&#39;s Changed&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;fix(core): add a time limit to web search and stop retries on abort by &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/sanvisasanapuri/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/sanvisasanapuri&quot;&gt;@sanvisasanapuri&lt;/a&gt; in &lt;a class=&quot;issue-link js-issue-link&quot; data-error-text=&quot;Failed to load title&quot; data-id=&quot;6558409633&quot; data-permission-text=&quot;Title is private&quot; data-url=&quot;https://github.com/google-gemini/gemini-cli/issues/30415&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/google-gemini/gemini-cli/pull/30415/hovercard&quot; href=&quot;https://github.com/google-gemini/gemini-cli/pull/30415&quot;&gt;#30415&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;New Contributors&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/sanvisasanapuri/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/sanvisasanapuri&quot;&gt;@sanvisasanapuri&lt;/a&gt; made their first contribution in &lt;a class=&quot;issue-link js-issue-link&quot; data-error-text=&quot;Failed to load title&quot; data-id=&quot;6558409633&quot; data-permission-text=&quot;Title is private&quot; data-url=&quot;https://github.com/google-gemini/gemini-cli/issues/30415&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/google-gemini/gemini-cli/pull/30415/hovercard&quot; href=&quot;https://github.com/google-gemini/gemini-cli/pull/30415&quot;&gt;#30415&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;Full Changelog&lt;/strong&gt;: &lt;a class=&quot;commit-link&quot; href=&quot;https://github.com/google-gemini/gemini-cli/compare/v0.73.0-nightly.20261202.ge98c23e8a...v0.73.0-nightly.20261203.gd2d10b90a&quot;&gt;&lt;tt&gt;v0.73.0-nightly.20261202.ge98c23e8a...v0.73.0-nightly.20261203.gd2d10b90a&lt;/tt&gt;&lt;/a&gt;&lt;/p&gt;</content>
+    <author>
+      <name>gemini-cli-robot</name>
+    </author>
+    <media:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/224641728?s=60&amp;v=4"/>
+  </entry>
+</feed>

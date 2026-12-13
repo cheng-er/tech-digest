@@ -1,0 +1,1136 @@
+{
+  "hits": [
+    {
+      "_highlightResult": {
+        "author": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "xhevahir"
+        },
+        "story_text": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "<a href=\"https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026\" rel=\"nofollow\">https://github.com/openai/math/tree/main/preprints/Exotic-fo...</a>"
+        },
+        "title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]"
+        },
+        "url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf"
+        }
+      },
+      "_tags": [
+        "story",
+        "author_xhevahir",
+        "story_50769342",
+        "front_page"
+      ],
+      "author": "xhevahir",
+      "children": [
+        50769370,
+        50769508,
+        50770017,
+        50770416,
+        50770924,
+        50769616,
+        50769470,
+        50770144,
+        50769410,
+        50771065,
+        50769695
+      ],
+      "created_at": "2026-12-05T01:56:13Z",
+      "created_at_i": 1796435773,
+      "num_comments": 89,
+      "objectID": "50769342",
+      "points": 164,
+      "story_id": 50769342,
+      "story_text": "<a href=\"https:&#x2F;&#x2F;github.com&#x2F;openai&#x2F;math&#x2F;tree&#x2F;main&#x2F;preprints&#x2F;Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;openai&#x2F;math&#x2F;tree&#x2F;main&#x2F;preprints&#x2F;Exotic-fo...</a>",
+      "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+      "updated_at": "2026-12-05T07:25:05Z",
+      "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf"
+    },
+    {
+      "_highlightResult": {
+        "author": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "cyril-crutches"
+        },
+        "title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "C64 3D first person game written in assembly by an LLM"
+        },
+        "url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "https://github.com/needlestack/lest-c64"
+        }
+      },
+      "_tags": [
+        "story",
+        "author_cyril-crutches",
+        "story_50765708"
+      ],
+      "author": "cyril-crutches",
+      "children": [
+        50767831,
+        50766649,
+        50767709,
+        50765978,
+        50766431,
+        50766934,
+        50767747,
+        50768975,
+        50768508,
+        50766347,
+        50766672,
+        50766816,
+        50768408
+      ],
+      "created_at": "2026-12-04T19:33:25Z",
+      "created_at_i": 1796412805,
+      "num_comments": 45,
+      "objectID": "50765708",
+      "points": 114,
+      "story_id": 50765708,
+      "title": "C64 3D first person game written in assembly by an LLM",
+      "updated_at": "2026-12-05T07:12:20Z",
+      "url": "https://github.com/needlestack/lest-c64"
+    },
+    {
+      "_highlightResult": {
+        "author": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "georgehill"
+        },
+        "title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Measuring model capabilities for pacing the frontier"
+        },
+        "url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier"
+        }
+      },
+      "_tags": [
+        "story",
+        "author_georgehill",
+        "story_50765700",
+        "front_page"
+      ],
+      "author": "georgehill",
+      "children": [
+        50766214,
+        50766048,
+        50768810,
+        50769799,
+        50768753,
+        50768866,
+        50767343,
+        50768890,
+        50767874,
+        50768598,
+        50766919,
+        50769301,
+        50767984,
+        50766425,
+        50769240,
+        50766341,
+        50769079,
+        50770975,
+        50766240,
+        50770847,
+        50767044,
+        50766794,
+        50768590,
+        50768784,
+        50767166,
+        50768003,
+        50769197,
+        50766776,
+        50769951,
+        50766637,
+        50768904,
+        50768758,
+        50766201
+      ],
+      "created_at": "2026-12-04T19:32:35Z",
+      "created_at_i": 1796412755,
+      "num_comments": 81,
+      "objectID": "50765700",
+      "points": 163,
+      "story_id": 50765700,
+      "title": "Measuring model capabilities for pacing the frontier",
+      "updated_at": "2026-12-05T07:24:36Z",
+      "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier"
+    },
+    {
+      "_highlightResult": {
+        "author": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "speckx"
+        },
+        "title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Claude still falls for old jailbreak exploits"
+        },
+        "url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "https://spectrum.ieee.org/anthropic-ipo-security"
+        }
+      },
+      "_tags": [
+        "story",
+        "author_speckx",
+        "story_50764475",
+        "front_page"
+      ],
+      "author": "speckx",
+      "children": [
+        50766152,
+        50765439,
+        50764980,
+        50765710,
+        50765636,
+        50768744,
+        50766530,
+        50765041,
+        50766375,
+        50766342,
+        50764626,
+        50764996,
+        50766282,
+        50764959,
+        50764799,
+        50764651,
+        50765024,
+        50766165,
+        50765015,
+        50770220,
+        50765616,
+        50764850,
+        50767556,
+        50768021,
+        50771094,
+        50770427,
+        50769984,
+        50765845,
+        50765076
+      ],
+      "created_at": "2026-12-04T18:03:19Z",
+      "created_at_i": 1796407399,
+      "num_comments": 195,
+      "objectID": "50764475",
+      "points": 345,
+      "story_id": 50764475,
+      "title": "Claude still falls for old jailbreak exploits",
+      "updated_at": "2026-12-05T07:24:06Z",
+      "url": "https://spectrum.ieee.org/anthropic-ipo-security"
+    },
+    {
+      "_highlightResult": {
+        "author": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "dimonomid"
+        },
+        "title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "The spectrum between coding and vibe coding"
+        },
+        "url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "https://dmitryfrank.com/articles/ai_for_coding_in_2026"
+        }
+      },
+      "_tags": [
+        "story",
+        "author_dimonomid",
+        "story_50763084",
+        "front_page"
+      ],
+      "author": "dimonomid",
+      "children": [
+        50767534,
+        50768017,
+        50765684,
+        50764073,
+        50766902,
+        50764903,
+        50768645,
+        50765816,
+        50765262,
+        50765834,
+        50769632,
+        50768596,
+        50765888,
+        50768804,
+        50765945,
+        50769580,
+        50766430,
+        50763956,
+        50763748,
+        50769907,
+        50769459,
+        50764015,
+        50763692,
+        50767180,
+        50763901,
+        50769051,
+        50766211,
+        50769220,
+        50766188,
+        50764201,
+        50767674,
+        50766144,
+        50764203,
+        50765008,
+        50770332,
+        50768354,
+        50764169,
+        50769219,
+        50768520,
+        50769629,
+        50769563,
+        50765053,
+        50763921
+      ],
+      "created_at": "2026-12-04T16:33:53Z",
+      "created_at_i": 1796402033,
+      "num_comments": 110,
+      "objectID": "50763084",
+      "points": 183,
+      "story_id": 50763084,
+      "title": "The spectrum between coding and vibe coding",
+      "updated_at": "2026-12-05T07:24:36Z",
+      "url": "https://dmitryfrank.com/articles/ai_for_coding_in_2026"
+    },
+    {
+      "_highlightResult": {
+        "author": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "saikatsg"
+        },
+        "title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Plain Text Accounting"
+        },
+        "url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "https://plaintextaccounting.org/"
+        }
+      },
+      "_tags": [
+        "story",
+        "author_saikatsg",
+        "story_50756452"
+      ],
+      "author": "saikatsg",
+      "children": [
+        50760836,
+        50769300,
+        50760468,
+        50760244,
+        50759236,
+        50759464,
+        50769232,
+        50761336,
+        50760975,
+        50763063,
+        50760475,
+        50761530,
+        50757738,
+        50760603,
+        50761795,
+        50760269,
+        50760133,
+        50759742,
+        50761925,
+        50765140,
+        50761745,
+        50757405,
+        50760980,
+        50759212,
+        50760430
+      ],
+      "created_at": "2026-12-04T04:29:23Z",
+      "created_at_i": 1796358563,
+      "num_comments": 71,
+      "objectID": "50756452",
+      "points": 184,
+      "story_id": 50756452,
+      "title": "Plain Text Accounting",
+      "updated_at": "2026-12-05T07:21:20Z",
+      "url": "https://plaintextaccounting.org/"
+    },
+    {
+      "_highlightResult": {
+        "author": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Philpax"
+        },
+        "story_text": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "<a href=\"https://artificialanalysis.ai/models/qwen4-35b-a3b\" rel=\"nofollow\">https://artificialanalysis.ai/models/qwen4-35b-a3b</a>"
+        },
+        "title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Qwen4-35B-A3B"
+        },
+        "url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+        }
+      },
+      "_tags": [
+        "story",
+        "author_Philpax",
+        "story_50755448"
+      ],
+      "author": "Philpax",
+      "children": [
+        50757580,
+        50755735,
+        50755597,
+        50757924,
+        50756427,
+        50762355,
+        50755672,
+        50757245,
+        50755642,
+        50756252,
+        50763662,
+        50759870,
+        50755828,
+        50756539,
+        50760589,
+        50755615,
+        50757386,
+        50759782,
+        50755621,
+        50758273,
+        50756359,
+        50756169,
+        50758207,
+        50758841,
+        50760538,
+        50759572,
+        50759921,
+        50756991,
+        50755787,
+        50756597,
+        50756043,
+        50755535,
+        50757361,
+        50756617,
+        50756668,
+        50758072,
+        50757160,
+        50767766,
+        50755949,
+        50765593,
+        50756166,
+        50756173,
+        50757527,
+        50757520,
+        50756827,
+        50757497,
+        50756086,
+        50756629
+      ],
+      "created_at": "2026-12-04T02:12:12Z",
+      "created_at_i": 1796350332,
+      "num_comments": 240,
+      "objectID": "50755448",
+      "points": 981,
+      "story_id": 50755448,
+      "story_text": "<a href=\"https:&#x2F;&#x2F;artificialanalysis.ai&#x2F;models&#x2F;qwen4-35b-a3b\" rel=\"nofollow\">https:&#x2F;&#x2F;artificialanalysis.ai&#x2F;models&#x2F;qwen4-35b-a3b</a>",
+      "title": "Qwen4-35B-A3B",
+      "updated_at": "2026-12-05T07:01:50Z",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+    },
+    {
+      "_highlightResult": {
+        "author": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "_____k"
+        },
+        "title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Honeypots that hack the hacking agent back"
+        },
+        "url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "https://github.com/NebuSec/ArtexPot"
+        }
+      },
+      "_tags": [
+        "story",
+        "author______k",
+        "story_50752625"
+      ],
+      "author": "_____k",
+      "children": [
+        50760483,
+        50755658,
+        50757475,
+        50757799,
+        50754286,
+        50754633,
+        50760586,
+        50760357,
+        50766299,
+        50761790,
+        50755526,
+        50758718,
+        50758215,
+        50755791,
+        50757690,
+        50757025
+      ],
+      "created_at": "2026-12-03T21:20:34Z",
+      "created_at_i": 1796332834,
+      "num_comments": 47,
+      "objectID": "50752625",
+      "points": 148,
+      "story_id": 50752625,
+      "title": "Honeypots that hack the hacking agent back",
+      "updated_at": "2026-12-05T05:00:23Z",
+      "url": "https://github.com/NebuSec/ArtexPot"
+    },
+    {
+      "_highlightResult": {
+        "author": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "bobbitybobob"
+        },
+        "title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090"
+        },
+        "url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090"
+        }
+      },
+      "_tags": [
+        "story",
+        "author_bobbitybobob",
+        "story_50751970"
+      ],
+      "author": "bobbitybobob",
+      "children": [
+        50753354,
+        50752557,
+        50752344,
+        50759362,
+        50753079,
+        50759426,
+        50753361,
+        50755217,
+        50757429,
+        50752952,
+        50752527,
+        50754338,
+        50755226,
+        50764915,
+        50755421,
+        50752332,
+        50755868,
+        50762957,
+        50758069,
+        50759670,
+        50757224,
+        50752569,
+        50762764,
+        50758223,
+        50755017,
+        50755564,
+        50761406,
+        50755975,
+        50755187,
+        50756167,
+        50754373,
+        50764118,
+        50754956,
+        50752431,
+        50753575
+      ],
+      "created_at": "2026-12-03T20:30:54Z",
+      "created_at_i": 1796329854,
+      "num_comments": 105,
+      "objectID": "50751970",
+      "points": 404,
+      "story_id": 50751970,
+      "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+      "updated_at": "2026-12-05T05:56:36Z",
+      "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090"
+    },
+    {
+      "_highlightResult": {
+        "author": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "tatersolid"
+        },
+        "title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Post-quantum key exchange in Tailscale v1.106"
+        },
+        "url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "https://tailscale.com/blog/pqc-key-exchange"
+        }
+      },
+      "_tags": [
+        "story",
+        "author_tatersolid",
+        "story_50750276"
+      ],
+      "author": "tatersolid",
+      "children": [
+        50750704,
+        50755333,
+        50750610,
+        50751641,
+        50759806,
+        50762359,
+        50750842,
+        50754692,
+        50756018,
+        50753028,
+        50756262,
+        50762273,
+        50756877,
+        50755974,
+        50758595,
+        50755390,
+        50756384,
+        50758056,
+        50752345,
+        50753803,
+        50759681,
+        50751318,
+        50756322,
+        50757591,
+        50755617,
+        50751506,
+        50751337
+      ],
+      "created_at": "2026-12-03T18:29:02Z",
+      "created_at_i": 1796322542,
+      "num_comments": 99,
+      "objectID": "50750276",
+      "points": 507,
+      "story_id": 50750276,
+      "title": "Post-quantum key exchange in Tailscale v1.106",
+      "updated_at": "2026-12-05T06:39:50Z",
+      "url": "https://tailscale.com/blog/pqc-key-exchange"
+    },
+    {
+      "_highlightResult": {
+        "author": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "magru"
+        },
+        "title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Prelude 9B open European model"
+        },
+        "url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "https://openeurollm.eu/blog/prelude-announcement"
+        }
+      },
+      "_tags": [
+        "story",
+        "author_magru",
+        "story_50749376"
+      ],
+      "author": "magru",
+      "children": [
+        50749572,
+        50752193,
+        50750518,
+        50751315,
+        50750852,
+        50750356,
+        50751695,
+        50750424,
+        50750795,
+        50750486,
+        50750817,
+        50759643,
+        50752503,
+        50754109,
+        50762334,
+        50751714,
+        50752437,
+        50750799,
+        50749377,
+        50752368,
+        50754662,
+        50753394,
+        50753888,
+        50752755,
+        50752604,
+        50749980,
+        50750164,
+        50750055,
+        50755074,
+        50750330,
+        50750983,
+        50750352,
+        50754821,
+        50753834,
+        50759013,
+        50751487,
+        50750469,
+        50758015,
+        50750821,
+        50755992,
+        50759402,
+        50751052,
+        50754323,
+        50751101,
+        50753900,
+        50753710,
+        50753098,
+        50752950,
+        50752322,
+        50750254
+      ],
+      "created_at": "2026-12-03T17:32:51Z",
+      "created_at_i": 1796319171,
+      "num_comments": 267,
+      "objectID": "50749376",
+      "points": 969,
+      "story_id": 50749376,
+      "title": "Prelude 9B open European model",
+      "updated_at": "2026-12-05T07:20:50Z",
+      "url": "https://openeurollm.eu/blog/prelude-announcement"
+    },
+    {
+      "_highlightResult": {
+        "author": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "choult"
+        },
+        "title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Laravel for COBOL"
+        },
+        "url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "https://github.com/pihedy/laravel-cobol"
+        }
+      },
+      "_tags": [
+        "story",
+        "author_choult",
+        "story_50748433"
+      ],
+      "author": "choult",
+      "children": [
+        50751004,
+        50749278,
+        50750951,
+        50750406,
+        50756926,
+        50749684,
+        50758617,
+        50757839,
+        50750081,
+        50749953,
+        50758916,
+        50757710,
+        50753100,
+        50750862,
+        50757731,
+        50751422,
+        50752630,
+        50754966,
+        50762264,
+        50753307,
+        50748569,
+        50748682,
+        50749162,
+        50750818,
+        50749732,
+        50748944,
+        50749829,
+        50750262,
+        50759707,
+        50749850,
+        50749970,
+        50757775,
+        50749596,
+        50755419,
+        50752050,
+        50749032,
+        50750206,
+        50761045,
+        50749760,
+        50748728,
+        50755554,
+        50749449,
+        50749914,
+        50749496,
+        50750178,
+        50750696,
+        50749675,
+        50755238,
+        50748589,
+        50751558,
+        50748723,
+        50748771,
+        50749003,
+        50749021,
+        50748913,
+        50750417,
+        50751877,
+        50751186,
+        50749364,
+        50749512,
+        50749294,
+        50748808
+      ],
+      "created_at": "2026-12-03T16:37:44Z",
+      "created_at_i": 1796315864,
+      "num_comments": 168,
+      "objectID": "50748433",
+      "points": 471,
+      "story_id": 50748433,
+      "title": "Laravel for COBOL",
+      "updated_at": "2026-12-05T07:08:50Z",
+      "url": "https://github.com/pihedy/laravel-cobol"
+    },
+    {
+      "_highlightResult": {
+        "author": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "ModelForge"
+        },
+        "title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "How far behind are open-weight models?"
+        },
+        "url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html"
+        }
+      },
+      "_tags": [
+        "story",
+        "author_ModelForge",
+        "story_50748168"
+      ],
+      "author": "ModelForge",
+      "children": [
+        50749359,
+        50749936,
+        50750500,
+        50748817,
+        50751997,
+        50749842,
+        50750657,
+        50749725,
+        50753026,
+        50748911,
+        50748877,
+        50750472,
+        50762430,
+        50763286,
+        50748841,
+        50761115,
+        50749623,
+        50748828,
+        50762427,
+        50758983,
+        50758622,
+        50752259,
+        50756616,
+        50757408,
+        50760921,
+        50759508,
+        50754245,
+        50753568,
+        50750460,
+        50752584,
+        50754636,
+        50749515,
+        50755290,
+        50755846,
+        50754872,
+        50752669,
+        50750969,
+        50750190,
+        50757756,
+        50748824,
+        50749056,
+        50749695,
+        50750580,
+        50749080,
+        50750485,
+        50757070,
+        50755704,
+        50753304,
+        50754127,
+        50750009,
+        50749176,
+        50748964,
+        50761606,
+        50751107,
+        50753769,
+        50761189,
+        50754353,
+        50760897,
+        50758261,
+        50761403,
+        50749935,
+        50750249,
+        50750565,
+        50748788,
+        50756008,
+        50749799,
+        50751702,
+        50749600,
+        50749542,
+        50754134,
+        50750651,
+        50749195,
+        50753242,
+        50749770,
+        50749937,
+        50749581,
+        50749272,
+        50748739
+      ],
+      "created_at": "2026-12-03T16:22:57Z",
+      "created_at_i": 1796314977,
+      "num_comments": 623,
+      "objectID": "50748168",
+      "points": 805,
+      "story_id": 50748168,
+      "title": "How far behind are open-weight models?",
+      "updated_at": "2026-12-05T07:21:52Z",
+      "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html"
+    },
+    {
+      "_highlightResult": {
+        "author": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "cmrdporcupine"
+        },
+        "title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model"
+        },
+        "url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "https://github.com/MiniMax-AI/MiniMax-M4"
+        }
+      },
+      "_tags": [
+        "story",
+        "author_cmrdporcupine",
+        "story_50747624"
+      ],
+      "author": "cmrdporcupine",
+      "children": [
+        50751910,
+        50748813,
+        50750192,
+        50749355,
+        50750088,
+        50748680,
+        50749034,
+        50748746,
+        50748719,
+        50761907,
+        50749606,
+        50749764,
+        50752347,
+        50759390,
+        50748857,
+        50756127,
+        50748908,
+        50748791,
+        50748909,
+        50750383,
+        50754394,
+        50759276,
+        50749014,
+        50757604,
+        50751364,
+        50758074,
+        50748963,
+        50750051,
+        50756976,
+        50754893,
+        50752886,
+        50748727,
+        50748862
+      ],
+      "created_at": "2026-12-03T15:52:34Z",
+      "created_at_i": 1796313154,
+      "num_comments": 203,
+      "objectID": "50747624",
+      "points": 564,
+      "story_id": 50747624,
+      "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
+      "updated_at": "2026-12-05T06:18:36Z",
+      "url": "https://github.com/MiniMax-AI/MiniMax-M4"
+    },
+    {
+      "_highlightResult": {
+        "author": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "zener79"
+        },
+        "title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Show HN: Nixorium – NixOS fleet management, in daily use in my school's labs"
+        },
+        "url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "https://github.com/giovantenne/nixorium"
+        }
+      },
+      "_tags": [
+        "story",
+        "author_zener79",
+        "story_50746009",
+        "show_hn"
+      ],
+      "author": "zener79",
+      "children": [
+        50747284,
+        50747557,
+        50752264,
+        50748905,
+        50747726,
+        50753574,
+        50750317,
+        50749185,
+        50753652,
+        50749074,
+        50747524,
+        50752473,
+        50748544,
+        50751111,
+        50747170,
+        50747541,
+        50750173,
+        50759845,
+        50750267,
+        50758378,
+        50753457,
+        50762128,
+        50753504,
+        50750202
+      ],
+      "created_at": "2026-12-03T14:15:12Z",
+      "created_at_i": 1796307312,
+      "num_comments": 52,
+      "objectID": "50746009",
+      "points": 146,
+      "story_id": 50746009,
+      "title": "Show HN: Nixorium – NixOS fleet management, in daily use in my school's labs",
+      "updated_at": "2026-12-05T07:13:36Z",
+      "url": "https://github.com/giovantenne/nixorium"
+    },
+    {
+      "_highlightResult": {
+        "author": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "acossta"
+        },
+        "title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Mistral Crash Dynamics, aka Crashtral"
+        },
+        "url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "https://mistral.ai/news/mistral-crash-dynamics/"
+        }
+      },
+      "_tags": [
+        "story",
+        "author_acossta",
+        "story_50745806"
+      ],
+      "author": "acossta",
+      "children": [
+        50749922,
+        50752428,
+        50752810,
+        50751870,
+        50753720,
+        50769375,
+        50760176,
+        50758166,
+        50751630,
+        50755881
+      ],
+      "created_at": "2026-12-03T14:02:25Z",
+      "created_at_i": 1796306545,
+      "num_comments": 17,
+      "objectID": "50745806",
+      "points": 175,
+      "story_id": 50745806,
+      "title": "Mistral Crash Dynamics, aka Crashtral",
+      "updated_at": "2026-12-05T05:05:53Z",
+      "url": "https://mistral.ai/news/mistral-crash-dynamics/"
+    }
+  ],
+  "nbHits": 16,
+  "hitsPerPage": 100
+}

@@ -1,0 +1,10 @@
+﻿import fs from 'node:fs';
+const mode=process.argv[2];
+let raw=''; for await(const chunk of process.stdin) raw+=chunk;
+const prompt=JSON.parse(raw).message.content;
+const items=JSON.parse(prompt.split('\n条目：')[1]);
+const summary=prompt.includes('已入选条目');
+fs.writeFileSync('invocation.json',JSON.stringify({ids:items.map(i=>i.id),summary}));
+if(mode==='hold-score' && !summary || mode==='hold-summary' && summary) await new Promise(resolve=>setTimeout(resolve,60000));
+const fail=mode==='recover' && items[0].id!=='batch-3';
+console.log(JSON.stringify({event:'result',result:{status:fail?'ERROR':'SUCCESS',response:JSON.stringify(items.map(i=>({id:i.id,score:8,reason:'公开证据有效',summary:'独立中文摘要。'}))),usage:{input_tokens:11,output_tokens:3,total_tokens:14}}}));

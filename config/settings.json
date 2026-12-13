@@ -1,0 +1,165 @@
+{
+  "timezone": "Asia/Shanghai",
+  "selectionScore": 7,
+  "alertScore": 9,
+  "eventGroups": {
+    "enabled": true,
+    "scoreMargin": 1,
+    "maxCandidates": 40,
+    "maxGroupSize": 6,
+    "maxPublicationGapHours": 48,
+    "dailyLimit": 4
+  },
+  "quotas": {
+    "hardcore": 8,
+    "tools": 6
+  },
+  "maxAgeHours": 72,
+  "maxPerSource": 50,
+  "rollingPagePatterns": [
+    "/(?:docs|documentation)(?:/|$)",
+    "/(?:[^/]*-)?(?:release-notes|changelog)(?:/|$)",
+    "/(?:models|model-list)$"
+  ],
+  "officialSisterSites": {
+    "domainGroups": [["deepmind.google", "blog.google", "developers.googleblog.com"]],
+    "minSlugWords": 3,
+    "maxPublicationGapHours": 72
+  },
+  "html": {
+    "articlePageLimit": 8,
+    "articleRetryDelaysMinutes": [30, 60]
+  },
+  "articleBody": {
+    "enabled": true,
+    "allowFakeIpRange": true,
+    "maxContentChars": 4000,
+    "maxRequests": 60,
+    "maxConcurrent": 2,
+    "timeoutMs": 15000,
+    "maxBytes": 2097152,
+    "cacheHours": 720,
+    "retryHours": 6,
+    "hnCommentsLimit": 5,
+    "hnCommentMaxChars": 300,
+    "perHostMaxRequests": 20,
+    "perHostMinIntervalMs": 2000,
+    "scoringMaxDeferredRounds": 3,
+    "scoringMaxDeferredHours": 24
+  },
+  "gemini": {
+    "model": "gemini-3.8-flash",
+    "endpoint": "https://generativelanguage.googleapis.com/v1beta/models/",
+    "scoringDailyLimit": 200,
+    "scoringByDirection": {
+      "hardcore": 150,
+      "tools": 50
+    },
+    "summaryDailyLimit": 30
+  },
+  "x": {
+    "eventDedup": {
+      "enabled": true,
+      "linkEvidence": false,
+      "maxPublicationGapHours": 72,
+      "maxExternalLinksPerPost": 1,
+      "excludedLinks": [
+        { "path": "^/$", "reason": "域名根路径指向站点首页，查询参数不构成内容路径" },
+        { "hosts": ["t.co"], "path": "^/", "reason": "未展开的短链不提供真实目的地" },
+        { "path": "^/(?:docs|documentation|blog|news|index|changelog)$", "reason": "文档入口与栏目索引指向持续更新的列表" },
+        { "hosts": ["arxiv.org"], "path": "^/list(?:/|$)", "reason": "预印本分类列表持续更新，论文摘要页仍可匹配" },
+        { "hosts": ["blog.google"], "path": "^/technology/ai$", "reason": "AI 栏目聚合多篇发布文章" },
+        { "hosts": ["claude.com"], "path": "^/product/overview$", "reason": "常驻产品概览供不同发布共用" },
+        { "hosts": ["github.com", "huggingface.co"], "path": "^/[^/]+$", "reason": "单节路径多为组织、用户或平台索引，无法识别具体仓库或资源" },
+        { "hosts": ["x.com", "twitter.com", "mobile.twitter.com"], "path": "^/(?:[^/]+$|(?:i/flow|intent|search|explore|settings)(?:/|$))", "reason": "账号主页和平台导航不会指向具体帖子" },
+        { "hosts": ["youtube.com", "m.youtube.com"], "path": "^/(?:feed|channel|c|user|@[^/]+|results|gaming)(?:/|$)", "reason": "频道、列表流和搜索页持续更新，具体视频仍可匹配" },
+        { "hosts": ["linkedin.com"], "path": "^/(?:(?:in|company|school|groups|jobs|learning|search)(?:/|$)|feed(?:$|/(?!update/)))", "reason": "个人、组织与聚合页面会反复出现，具体动态仍可匹配" }
+      ]
+    },
+    "body": {
+      "enabled": true,
+      "minContentChars": 80,
+      "maxContentChars": 20000,
+      "maxRequests": 30,
+      "maxConcurrent": 2,
+      "cacheHours": 168,
+      "retryHours": 6
+    },
+    "grok": {
+      "executable": "grok",
+      "fxEndpoint": "https://api.fxtwitter.com",
+      "queryMaxLength": 450,
+      "builders": {
+        "enabled": true,
+        "args": [
+          "--output-format",
+          "json",
+          "--no-subagents",
+          "--max-turns",
+          "3"
+        ],
+        "dailyLimit": 1,
+        "timeoutMs": 300000,
+        "maxPosts": 20,
+        "minFaves": 30,
+        "discoveryWindowHours": 48,
+        "promptFile": "config/grok-builders-prompt.txt"
+      },
+      "discover": {
+        "enabled": true,
+        "args": [
+          "--output-format",
+          "json",
+          "--no-subagents",
+          "--max-turns",
+          "6"
+        ],
+        "dailyLimit": 1,
+        "timeoutMs": 600000,
+        "maxPosts": 20,
+        "minFaves": 30,
+        "discoveryWindowHours": 48,
+        "promptFile": "config/grok-prompt.txt"
+      }
+    }
+  },
+  "github": {
+    "enrichLimit": 30,
+    "newDays": 30,
+    "suspiciousDailyGrowth": 1000,
+    "minContributors": 3,
+    "minReleases": 1
+  },
+  "aiKeywords": [
+    "ai",
+    "llm",
+    "gpt",
+    "agent",
+    "model",
+    "inference",
+    "diffusion",
+    "transformer",
+    "neural",
+    "machine learning",
+    "人工智能",
+    "大模型"
+  ],
+  "credentialsDir": null,
+  "llm": {
+    "backend": "agy",
+    "agy": {
+      "executable": "agy",
+      "scoreModels": [
+        "gemini-4-hydrogen-medium",
+        "claude-opus-5-5-medium"
+      ],
+      "summaryModels": [
+        "gemini-4-hydrogen-medium",
+        "claude-opus-5-5-medium"
+      ],
+      "scoreBatchSize": 10,
+      "summaryBatchSize": 5,
+      "timeoutMs": 180000
+    }
+  }
+}

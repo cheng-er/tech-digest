@@ -1,0 +1,75 @@
+{
+  "openai": {
+    "id": "openai",
+    "type": "rss",
+    "url": "https://openai.com/news/rss.xml",
+    "direction": "hardcore",
+    "threshold": {},
+    "official": true
+  },
+  "deepmind": {
+    "id": "deepmind",
+    "type": "rss",
+    "url": "https://deepmind.google/blog/rss.xml",
+    "direction": "hardcore",
+    "threshold": {},
+    "official": true
+  },
+  "google-blog": {
+    "id": "google-blog",
+    "type": "rss",
+    "url": "https://blog.google/technology/ai/rss/",
+    "direction": "hardcore",
+    "threshold": {},
+    "official": true
+  },
+  "juya": {
+    "id": "juya",
+    "type": "juya",
+    "url": "https://daily.juya.uk/rss.xml",
+    "direction": "hardcore",
+    "maxAgeHours": 30,
+    "scoreContextChars": 240,
+    "officialDomains": [
+      "openai.com",
+      "anthropic.com",
+      "claude.com",
+      "google",
+      "google.com",
+      "deepmind.google",
+      "mistral.ai",
+      "meta.com",
+      "ai.com",
+      "qwenlm.github.io",
+      "qwen.ai",
+      "deepseek.com",
+      "tencent.com",
+      "cognition.ai",
+      "opencode.ai",
+      "modelscope.cn",
+      "thinkingmachines.ai",
+      "perplexity.ai",
+      "artificialanalysis.ai",
+      "nvidia.com",
+      "nginx.org"
+    ]
+  },
+  "testingcatalog": {
+    "id": "testingcatalog",
+    "type": "rss",
+    "url": "https://www.testingcatalog.com/rss/",
+    "direction": "hardcore",
+    "articleEvidenceSelector": "main article",
+    "originalArticlePathPattern": "/(?:news|blog|index|announcements?|updates|research|models-and-research)/",
+    "originalPublicationGapHours": 72,
+    "official": false
+  },
+  "hf-blog": {
+    "id": "hf-blog",
+    "type": "rss",
+    "url": "https://huggingface.co/blog/feed.xml",
+    "direction": "hardcore",
+    "threshold": {},
+    "official": true
+  }
+}
